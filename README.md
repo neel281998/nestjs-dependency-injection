@@ -5,7 +5,7 @@ A NestJS application demonstrating **Dependency Injection (DI)**, **shared servi
 ## Links
 
 - **GitHub Repository**: https://github.com/neel281998/nestjs-dependency-injection
-- **Live Deploy URL (Vercel)**: *Pending deployment update*
+- **Live Deploy URL (Vercel)**: https://nestjs-dependency-injection.vercel.app
 
 ## Module Dependency Architecture
 
